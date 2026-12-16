@@ -12,6 +12,8 @@ window.ETQ_OPCIONES = [
   { clave: "MIBANCO",        nombre: "Mibanco",        frase: "«con respaldo de Credicorp»" },
   { clave: "APUESTA_TOTAL",  nombre: "Apuesta Total",  frase: "«…celebrar en Apuesta Total»" },
   { clave: "INDRIVE",        nombre: "InDrive",        frase: "«la super app de movilidad»" },
+  { clave: "ASBANC",         nombre: "ASBANC (bloquea tarjetas)", frase: "«bloquea al toque… con el respaldo de Asociación de Bancos del Perú»" },
+  { clave: "INNOVA_SCHOOLS", nombre: "Innova Schools", frase: "«preparados para destacar en la vida real»" },
   { clave: "OTROS",          nombre: "OTROS",          frase: "noticias, música, otro anuncio, silencio", especial: true },
   { clave: "NO_SEGURO",      nombre: "No estoy seguro", frase: "", especial: true }
 ];
